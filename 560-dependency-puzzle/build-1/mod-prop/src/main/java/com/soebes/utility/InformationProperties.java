@@ -9,9 +9,9 @@ import java.util.Properties;
 public class InformationProperties {
 
     private static final String SERVER = "server";
-    
+
     public static final String SERVER_DEFAULT = "http://www.server-default.com";
-    
+
     private Properties properties;
 
     public InformationProperties(String propertiesFile) throws IOException {
@@ -25,8 +25,6 @@ public class InformationProperties {
     }
 
     public URL getServer() throws MalformedURLException {
-        String url = properties.getProperty(SERVER);
-        return new URL(url);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

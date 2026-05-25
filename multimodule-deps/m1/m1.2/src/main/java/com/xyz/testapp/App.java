@@ -2,8 +2,7 @@ package com.xyz.testapp;
 
 public class App {
 
-	public static void main(String[] args) {
-		System.out.println("This is App");
-	}
-
+    public static void main(String[] args) {
+        throw new UnsupportedOperationException("STUB: not implemented");
+    }
 }

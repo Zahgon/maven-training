@@ -10,6 +10,6 @@ public class MainCommand {
     private boolean help;
 
     public boolean isHelp() {
-        return help;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

@@ -2,12 +2,10 @@ package com.soebes.training.maven.simple;
 
 import org.apache.log4j.Logger;
 
-
 /**
  * XXX.
  *
  * @author Karl Heinz Marbaise
- *
  */
 public class BitMask {
 
@@ -16,7 +14,7 @@ public class BitMask {
     private long bitMaskValue;
 
     public long getBitMaskValue() {
-        return bitMaskValue;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public BitMask() {
@@ -28,21 +26,14 @@ public class BitMask {
     }
 
     public void setBit(int bit) {
-        long bitMask = Long.rotateLeft(1, bit);
-        bitMaskValue |= bitMask;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void unsetBit(int bit) {
-        long bitMask = Long.rotateLeft(1, bit);
-        bitMaskValue ^= bitMask;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public boolean isBitSet(int bit) {
-        long bitMask = Long.rotateLeft(1, bit);
-        long result = this.bitMaskValue & bitMask;
-        if (result != 0) {
-            return true;
-        }
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }
